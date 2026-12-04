@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1796309306778,
+    "responsavel": {
+      "nome": "Carlos Silva",
+      "email": "carlos@email.com",
+      "telefone": "19999999999"
+    },
+    "evento": {
+      "nome": "Festival de Rock",
+      "data": "2026-12-20",
+      "horario": "21:00",
+      "local": "Praça Central",
+      "duracao": "03:00",
+      "publicoEstimado": "500",
+      "tipoAmbiente": "Ar Livre"
+    },
+    "dataCadastro": "2026-12-03T14:48:26.778Z"
+  }
+]
